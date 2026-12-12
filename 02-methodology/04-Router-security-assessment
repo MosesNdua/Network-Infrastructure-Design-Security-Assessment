@@ -1,7 +1,6 @@
 http://192.168.0.1 to access the router
-check the password
-check the guest network
-check the firewall
-Check the connected devices
-check the Administrator account
-check the firmware
+check the password - either unique or default or easy
+check the guest network - whether enabled or disabled
+check the firewall - whether enabled or disabled
+Check the connected devices - any unrecognized user
+check the firmware - either outdated or updated
