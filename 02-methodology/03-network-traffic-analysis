@@ -1,0 +1,4 @@
+sudo wireshark - to open wireshark
+ping -c 4 8.8.8.8 and ping -c 4 google.com to create traffic
+analysis of the following protocols  (arp,tcp,ICMP,dns,udp)
+tcp.flags.syn == 1 - Examining the tcp handshake
