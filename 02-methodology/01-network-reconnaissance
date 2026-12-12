@@ -1,1 +1,6 @@
+ip -br addr - to identify network interfaces
+ip route    - to identify default gateway
+cat /etc/resolv.conf  -to identify DNS configuration
+ping -c 4 8.8.8.8   - test network connectivity
+ping -c 4 google.com  - test DNS resolution
 
